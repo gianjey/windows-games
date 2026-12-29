@@ -37,7 +37,7 @@ file.o: file.cxx dibutil.h dibapi.h winbgitypes.h
 	$(CXX) $(CPPFLAGS) -c file.cxx
 
 graphics.h: winbgim.h
-	rm graphics.h
+	rm -f graphics.h
 	cp winbgim.h graphics.h
 
 bgi.exe: bgi.cxx
